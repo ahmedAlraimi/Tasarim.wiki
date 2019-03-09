@@ -1,0 +1,24 @@
+# Linux Bash Script :
+
+Create your first linux bash script as :
+
+* create and append the following to `my-script.sh`
+
+----
+$ echo '#!/bin/sh' > my-script.sh
+$ echo 'echo Hello World' >> my-script.sh
+$ chmod 755 my-script.sh
+$ ./my-script.sh
+Hello World
+$
+----
+
+when open the script : 
+`my-script.sh`
+you will see the following 
+
+----
+#!/bin/sh
+# This is a comment!
+echo Hello World
+----
