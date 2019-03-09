@@ -1,0 +1,14 @@
+# Image examples :
+
+Different image types can be used as follows :
+(Block, Inline, Inline image with positioning role, Embedded)
+
+#### Block
+
+[caption="Figure 1: ",link=https://www.flickr.com/photos/javh/5448336655]
+image::sunset.jpg[Sunset,300,200]
+
+
+#### Inline
+
+Click image:icons/play.png[Play, title="Play"] to get the party started.
