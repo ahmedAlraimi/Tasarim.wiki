@@ -1,0 +1,29 @@
+# C++ Code
+(Code block with title and syntax highlighting, Inline)
+
+
+#### Inline
+
+`cout <<` is used for output, `cin >>` is used for input. 
+
+#### Code block with title and syntax highlighting
+
+.circle.cpp
+[soruce, c++]
+----
+#include <iostream>
+using namespace std;
+
+const double pi = 3.14159;
+const char newLine = '\n';
+
+int main ()
+{
+  double r=3.0;               // radius
+  double circle;
+
+  circle = 2 * pi * r;
+  cout << circle;
+  cout << newline;
+}
+----
