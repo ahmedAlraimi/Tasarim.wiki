@@ -1,0 +1,18 @@
+# Table :
+
+Tables can be used as :
+
+[#description]#Table with two columns, a header, and two rows of content#
+
+
+
+
+|===
+|Name |Age
+|Ahmed |29
+|Hasan |18
+|===
+
+go to <<description>> ,,
+to go to <<3-Images.asciidoc#,Images>>
+
