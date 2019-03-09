@@ -1,0 +1,13 @@
+# Video examples :
+
+Different Video types can be used as follows :
+(Block, Embedded Youtube)
+
+#### Block
+
+video::video/countdown.mp4[Countdown]
+
+
+#### Embedded Youtube video
+
+video::dE6YAadepAA[youtube]
