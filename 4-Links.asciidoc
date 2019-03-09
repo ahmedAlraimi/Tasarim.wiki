@@ -1,0 +1,39 @@
+# Links examples :
+
+Different links types can be used as follows :
+
+#### External
+
+https://google.com - Google
+
+https://google.com[Google] 
+
+
+### Spaces & Special characters
+
+link:++https://google.com/?q=[x y]++[Google URL with special characters]
+
+
+### Relative
+
+link:index.html[Docs]
+
+
+### Link with attributes
+
+https://google.com[Google^]
+
+
+### Inline anchors
+
+[[line-a]]Inline anchors - a.
+
+[#line_b]#Inline anchors  - span.#
+
+
+### Internal cross references
+
+check <<devices>> for more details about devices types.
+
+you can check these <<devices,articles>>.
+
