@@ -1,19 +1,13 @@
-v1.0, 2014-06-01 updated 7 June 2014
-
-++++
-<link rel="stylesheet"  href="http://cdnjs.cloudflare.com/ajax/libs/font-awesome/3.1.0/css/font-awesome.min.css">
-++++
+= Admonitions
 
 :icons: font
 
-NOTE: Asciidoctor now supports font-based admonition icons, powered by Font Awesome!
+NOTE: This is an assignment for Tasarim Oruntuleri !
 
-== Overview
+WARNING: This is a public repository.
 
-Caelyf lacks a template servlet for markup documents written using the asciidoctor markup syntax.
-
-== Sample Application
-
-You can find most of our sample applications on our github anynines account at https://github.com/anynines/[https://github.com/anynines/]. 
-
-WARNING: You will need to signup with a cloud foundry PaaS provider before running any of these samples.
+[IMPORTANT] 
+.This is important
+==== 
+In this section an important text !
+====
