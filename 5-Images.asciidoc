@@ -15,7 +15,7 @@ Click image:icons/info.png[Play, title="Play"] to get the party started.
 
 #### Inline image with positioning role
 
-image:img/img1[picture,200,200,role="center"] Background !
+image:img/img1.jpg[picture,200,200,role="right"] Background !
 
 
 #### Embedded
